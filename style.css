@@ -1,0 +1,171 @@
+:root {
+    --primary: #7A1F3D;
+    --secondary: #B8324A;
+    --soft-pink: #F8E9ED;
+    --background: #F5F2F3;
+    --white: #FFFFFF;
+    --text: #333333;
+    --muted: #777777;
+}
+
+/* BODY */
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+/* JUDUL DAN PARAGRAF */
+
+h2 {
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+p {
+    color: var(--muted);
+}
+
+/* CARD */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.card-header {
+    padding: 15px 20px;
+    font-weight: 600;
+}
+
+.card-body {
+    padding: 22px;
+}
+
+/* TOMBOL */
+
+.btn {
+    border-radius: 8px;
+    padding: 9px 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Tombol utama */
+
+.btn-primary,
+.btn-success,
+.btn-secondary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--white);
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+.btn-secondary:hover {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--white);
+}
+
+/* Tombol menu dashboard */
+
+.menu-dashboard {
+    background-color: var(--primary) !important;
+    border: 1px solid var(--primary) !important;
+    color: var(--white) !important;
+    padding: 9px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.menu-dashboard:hover {
+    background-color: var(--secondary) !important;
+    border-color: var(--secondary) !important;
+    color: var(--white) !important;
+}
+
+/* FORM */
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 11px;
+    border: 1px solid #dddddd;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 0.2rem rgba(184, 50, 74, 0.12);
+}
+
+/* TABEL */
+
+.table {
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: var(--soft-pink);
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+.table td {
+    padding: 12px;
+}
+
+/* DASHBOARD */
+
+.dashboard-card {
+    background-color: var(--white);
+    padding: 22px;
+    border: 1px solid #F0DCE2;
+    border-left: 5px solid var(--primary);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(122, 31, 61, 0.08);
+    height: 100%;
+}
+
+.dashboard-card p {
+    color: var(--muted);
+}
+
+.dashboard-card h3 {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* ALERT */
+
+.alert {
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .btn {
+        margin-bottom: 5px;
+    }
+}
